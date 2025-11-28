@@ -1,0 +1,26 @@
+.banco {
+    position: fixed;
+    display: none;
+    height: 50rem;
+    width: 50rem;
+    background-color: rgb(255, 255, 255);
+    left: 25rem;
+    top: 10rem;
+    border-radius: 2rem;
+    box-shadow: 0.5rem 0.5rem 1rem black;
+}
+.mudar {
+    display: block;
+    z-index: 2;
+}
+.titulo {
+    width: 100%;
+    text-align: center;
+}
+.titulo h3 {
+    font-weight: bold;
+}
+#comentario:hover {
+    cursor: pointer;
+
+}
